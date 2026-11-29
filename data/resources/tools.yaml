@@ -1784,6 +1784,16 @@
   platforms: [macOS]
   cost: freemium
 
+- name: Tart Oven
+  url: https://github.com/vbnin/tart-oven
+  subcategory: Virtualization
+  description: Local web console for Tart macOS VMs that pulls images, clones and runs guests, rotates them on a schedule and checks MDM enrollment.
+  keywords: [tart, virtual machines, oci images, mdm enrollment, test lab]
+  platforms: [macOS]
+  cost: open-source
+  added: 2026-11-29
+  submitted_by: '@JordyThery'
+
 - name: Telepod, MacOnboardingMate
   url: https://www.agnosys.com/logiciels/
   subcategory: Onboarding
