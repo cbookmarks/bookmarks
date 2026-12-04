@@ -288,6 +288,15 @@
   description: Iru's blog archive of articles and videos for IT and security teams, including posts from when the company was Kandji.
   keywords: [iru, kandji, the sequence, endpoint security, mdm]
 
+- name: Settings Blog
+  url: https://settings.blog/en/
+  subcategory: Personal
+  keywords: [mdm, deployment, apple business, onboarding, scripting]
+  platforms: [macOS, iOS, iPadOS]
+  works_with: [any-mdm]
+  added: 2026-12-04
+  submitted_by: '@melihsancar'
+
 - name: SimpleMDM Blog
   url: https://simplemdm.com/blog/
   subcategory: Vendors
