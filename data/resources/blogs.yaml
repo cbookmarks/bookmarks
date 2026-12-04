@@ -145,6 +145,16 @@
   keywords: [dan snelson, mac health check, ddm os reminder, jamf pro, scripts]
   platforms: [macOS]
 
+- name: Mac Admin explained
+  url: https://macadminexplained.in
+  subcategory: Personal
+  keywords: [mac, mdm, mac device management]
+  platforms: [macOS, iOS, iPadOS]
+  works_with: [any-mdm]
+  cost: free
+  added: 2026-12-04
+  submitted_by: '@meshyamsundar'
+
 - name: MacAdmin Musings - Scott Blake
   url: https://macadminmusings.com/
   subcategory: Personal
