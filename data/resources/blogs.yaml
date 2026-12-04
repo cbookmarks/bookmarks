@@ -224,6 +224,7 @@
 
 - name: Motionbug
   url: https://motionbug.com
+  subcategory: Personal
   description: From DDM to VM; 🛌 Bedtime stories for MacAdmins 😴
   keywords: [vm, macos, jamf, tart, virtualisation]
   platforms: [macOS, iOS]
