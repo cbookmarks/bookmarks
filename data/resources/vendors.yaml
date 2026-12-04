@@ -137,3 +137,12 @@
   keywords: [mdm, munki, vpp, api, configuration profiles]
   platforms: [macOS, iOS]
   cost: paid
+
+- name: Xavier
+  url: https://xavier-dm.com
+  description: Cross-platform management for devices, servers and virtual machines, with AI governance and Munki and Homebrew installs on Macs.
+  keywords: [mdm, ddm, munki, homebrew, filevault, escrow, platform sso, zero-touch]
+  platforms: [macOS, iOS, iPadOS, tvOS]
+  cost: paid
+  added: 2026-12-04
+  submitted_by: '@jefferyabbott'
