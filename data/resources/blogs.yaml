@@ -146,7 +146,7 @@
   platforms: [macOS]
 
 - name: Mac Admin explained
-  url: macadminexplained.in
+  url: https://macadminexplained.in
   subcategory: Personal
   keywords: [mac, mdm, mac device management]
   platforms: [macOS, iOS, iPadOS]
