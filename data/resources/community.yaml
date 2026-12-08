@@ -70,6 +70,14 @@
   description: Community of Apple IT professionals across India, with a WhatsApp group, Slack channel, monthly huddles and the annual MAIC conference.
   keywords: [user group, india, maic, whatsapp, meetup, conference]
 
+- name: Mac Admins Japan
+  url: https://macadminsjapan.org/
+  subcategory: User groups & organisations
+  description: 'Community for people who manage Apple devices in Japan, with meetups in Tokyo and #macadmin-japan on the Mac Admins Slack.'
+  keywords: [meetup, user group, japan, tokyo, slack]
+  added: 2026-12-08
+  submitted_by: '@ttttakumi'
+
 - name: Mac Admins Open Source
   url: https://macadmins.io/
   subcategory: User groups & organisations
