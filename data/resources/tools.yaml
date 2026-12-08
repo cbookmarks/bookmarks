@@ -1610,6 +1610,17 @@
   platforms: [macOS]
   cost: open-source
 
+- name: SAP Privileges Configurator
+  url: https://sap.github.io/macOS-enterprise-privileges/
+  subcategory: Profiles & compliance
+  description: SAP's official web tool for building, validating and importing SAP Privileges configuration profiles.
+  keywords: [privileges, sap privileges, configuration profile, mobileconfig, admin rights, profile builder]
+  platforms: [macOS]
+  works_with: [any-mdm]
+  cost: free
+  added: 2026-12-08
+  submitted_by: '@andreavail-mv'
+
 - name: School Assembly - Jamf School Mac onboarding
   url: https://github.com/cantscript/SchoolAssembly
   subcategory: Onboarding
