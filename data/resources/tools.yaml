@@ -86,6 +86,15 @@
   keywords: [ddm, mdm, payloads, declarative device management, configuration profile]
   platforms: [macOS, iOS, iPadOS, tvOS, visionOS, watchOS]
 
+- name: AppRay
+  url: https://github.com/macbofh/AppRay
+  subcategory: Profiles & compliance
+  description: Reads a dropped app's entitlements, signature and privacy access, then exports a PPPC profile and a DDM app settings declaration.
+  keywords: [pppc, tcc, ddm, code requirement, entitlements, notarization]
+  platforms: [macOS]
+  cost: open-source
+  added: 2026-12-07
+
 - name: AppSettings2Blueprint
   url: https://github.com/JordyThery/AppSettings2Blueprint
   subcategory: Jamf
@@ -106,6 +115,15 @@
   cost: open-source
   added: 2026-10-24
   submitted_by: '@JordyThery'
+
+- name: ASBMUtil
+  url: https://github.com/rodchristiansen/asbmutil
+  subcategory: Utilities
+  description: Mac app and CLI for the Apple Business and Apple School Manager APIs, to list devices, assign MDM servers and check AppleCare coverage.
+  keywords: [abm, asm, api, mdm migration, activation lock, audit events]
+  platforms: [macOS]
+  cost: open-source
+  added: 2026-12-07
 
 - name: AutoPKG
   url: https://github.com/autopkg/autopkg
@@ -386,6 +404,15 @@
   cost: open-source
   added: 2026-10-24
 
+- name: DDM Update Companion
+  url: https://github.com/ecubrooks/DDM-Update-Companion
+  subcategory: Software updates
+  description: Menu bar app that shows a small popup with the version, deadline and time left for macOS updates enforced through DDM.
+  keywords: [declarative device management, update deadline, reminder, deferral, end-user messaging]
+  platforms: [macOS]
+  cost: open-source
+  added: 2026-12-07
+
 - name: Desktoppr
   url: https://github.com/scriptingosx/desktoppr
   subcategory: User environment
@@ -404,6 +431,15 @@
   cost: free
   added: 2026-11-18
   submitted_by: '@JordyThery'
+
+- name: Dexter
+  url: https://github.com/ParanoidAndroid91/dexter-releases
+  subcategory: Jamf
+  description: Mac app that erases multiple Macs through Jamf Pro from a CSV or computer groups, with a dry run and an audit log.
+  keywords: [mass erase, wipe, erase device, decommission, serial numbers]
+  platforms: [macOS]
+  works_with: [jamf]
+  added: 2026-12-07
 
 - name: DFUUtility
   url: https://github.com/thehallifax/DFUUtility
@@ -1290,6 +1326,16 @@
   platforms: [macOS]
   works_with: [jamf]
   added: 2026-11-18
+
+- name: Orchard View
+  url: https://github.com/Jamf-Concepts/orchard-view
+  subcategory: Jamf
+  description: Mac app combining Jamf Pro and Jamf School inventory with warranty and MDM assignments from Apple Business or Apple School Manager.
+  keywords: [jamf concepts, abm, asm, applecare, device inventory, reports]
+  platforms: [macOS]
+  works_with: [jamf]
+  cost: free
+  added: 2026-12-07
 
 - name: Outset - Login/boot script framework
   url: https://github.com/macadmins/outset
