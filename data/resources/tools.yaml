@@ -998,6 +998,17 @@
   works_with: [jamf, intune, workspace-one, iru, fleet, addigy]
   cost: free
 
+- name: Mac Desktop Info
+  url: https://github.com/GetInfo-ACN/MacDesktopInfo
+  subcategory: User environment
+  description: BGInfo-style desktop overlay showing user, computer and network details on Macs, configured through a Jamf Pro custom schema.
+  keywords: [bginfo, desktop info, jamf, custom schema, serial number, ip address, vpn]
+  platforms: [macOS]
+  works_with: [jamf]
+  cost: open-source
+  added: 2026-12-12
+  submitted_by: '@huseyinusta'
+
 - name: Mac Health Check
   url: https://github.com/dan-snelson/Mac-Health-Check
   subcategory: Inspection
