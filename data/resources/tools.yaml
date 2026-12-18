@@ -1231,6 +1231,16 @@
   platforms: [macOS]
   cost: open-source
 
+- name: MunkiReport
+  url: https://github.com/munkireport/munkireport-php
+  subcategory: Inspection
+  description: Self-hosted reporting server and Mac client that collects hardware, disk usage and module data into dashboards, with or without Munki.
+  keywords: [inventory, dashboard, fleet reporting, self-hosted, modules]
+  platforms: [macOS]
+  works_with: [munki]
+  cost: open-source
+  added: 2026-12-18
+
 - name: 'Muster: MDM Console'
   url: https://apps.apple.com/app/id6834886521
   subcategory: Jamf
