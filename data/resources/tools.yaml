@@ -228,6 +228,17 @@
   cost: open-source
   archived: true
 
+- name: Blueprints Explorer
+  url: https://github.com/jawheelr/Blueprints-Explorer
+  subcategory: Jamf
+  description: Mac app to browse, edit, deploy and undeploy existing Jamf Blueprints, with schema-driven editors for components, steps and scope.
+  keywords: [platform api, ddm, declarations, activation conditions, scope groups]
+  platforms: [macOS]
+  works_with: [jamf]
+  cost: open-source
+  added: 2026-12-21
+  submitted_by: '@JordyThery'
+
 - name: Blueshift
   url: https://github.com/Jamf-Concepts/blueshift
   subcategory: Profiles & compliance
