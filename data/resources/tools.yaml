@@ -1054,6 +1054,15 @@
   description: Source of the macadmins.io site for Mac Admins Open Source, which provides code signing certificates to community projects.
   keywords: [code signing, open source, nudge, sofa, community]
 
+- name: MacAdmins osquery Extension
+  url: https://github.com/macadmins/osquery-extension
+  subcategory: Inspection
+  description: Adds osquery tables for Mac admin data such as MDM enrollment, profiles, Munki, FileVault users, SOFA CVEs and unified logs.
+  keywords: [osquery, fleet, inventory, munki, sofa, mdm]
+  platforms: [macOS]
+  cost: open-source
+  added: 2026-12-28
+
 - name: MacAdmins Python
   url: https://github.com/macadmins/python
   subcategory: Utilities
@@ -1578,6 +1587,15 @@
   cost: open-source
   added: 2026-11-18
 
+- name: Recipe Robot
+  url: https://github.com/homebysix/recipe-robot
+  subcategory: Packaging
+  description: Creates AutoPkg recipes for a Mac app from its app bundle, download URL or GitHub repo, as a script or drag-and-drop app.
+  keywords: [autopkg, recipes, packaging, munki, jamf pro]
+  platforms: [macOS]
+  cost: open-source
+  added: 2026-12-28
+
 - name: Rectangle
   url: https://rectangleapp.com/
   subcategory: Productivity
@@ -1625,6 +1643,15 @@
   keywords: [superman, software update, deferral, deadline, restart, jamf pro]
   platforms: [macOS]
   cost: open-source
+
+- name: Santa
+  url: https://github.com/northpolesec/santa
+  subcategory: Security & identity
+  description: Allows or blocks executables, file access and removable media on Macs by rule, with an optional sync server for fleet policy.
+  keywords: [binary authorization, allowlisting, file access, north pole security, endpoint security]
+  platforms: [macOS]
+  cost: open-source
+  added: 2026-12-28
 
 - name: SAP Icons
   url: https://github.com/SAP/macOS-icon-generator

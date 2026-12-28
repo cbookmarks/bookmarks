@@ -41,6 +41,15 @@
   keywords: [patrick wardle, malware, lulu, obts, endpoint security]
   platforms: [macOS]
 
+- name: OpenIntuneBaseline
+  url: https://github.com/SkipToTheEndpoint/OpenIntuneBaseline
+  description: Community set of Microsoft Intune security policies for macOS, alongside Windows and BYOD sets, ready to import into a tenant.
+  keywords: [security baseline, settings catalog, hardening, cis, microsoft intune]
+  platforms: [macOS]
+  works_with: [intune]
+  cost: open-source
+  added: 2026-12-28
+
 - name: SOFA (Security RSS)
   url: https://sofa.macadmins.io/v1/rss_feed.xml
   description: SOFA's RSS feed of Apple OS, Safari, Xcode and XProtect releases, with counts of fixed and actively exploited vulnerabilities.
