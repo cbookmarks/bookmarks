@@ -1161,6 +1161,15 @@
   cost: open-source
   added: 2026-10-24
 
+- name: Mica
+  url: https://github.com/lukecharters/Mica
+  subcategory: Utilities
+  description: Mac app and CLI that build Self Service icons from SF Symbols or images, with badges, size previews and app icon extraction.
+  keywords: [self service icons, sf symbols, icon generator, branding, cli]
+  platforms: [macOS]
+  cost: open-source
+  added: 2026-12-31
+
 - name: Michael Epping presentations
   url: https://github.com/mepples21/presentations
   subcategory: Intune
@@ -1891,6 +1900,15 @@
   works_with: [any-mdm, jamf]
   cost: open-source
   added: 2026-10-24
+
+- name: Sysdiagnose Analyzer
+  url: https://github.com/laxthxdude/sysdiagnose-analyzer
+  subcategory: Inspection
+  description: Opens a Mac sysdiagnose archive and reports crashes, panics, power, network, storage and startup security findings, offline.
+  keywords: [sysdiagnose, troubleshooting, kernel panic, crash logs, diagnostics]
+  platforms: [macOS]
+  cost: free
+  added: 2026-12-31
 
 - name: Tart
   url: https://tart.run/
