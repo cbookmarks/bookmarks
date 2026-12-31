@@ -576,6 +576,16 @@
   platforms: [macOS]
   cost: open-source
 
+- name: Icon Browser
+  url: https://github.com/mvdbent/IconBrowser
+  subcategory: Utilities
+  description: Mac app that searches 23,000+ icons from SF Symbols, Simple Icons, AppCatalog and more, and copies them as PNG, SVG or symbol name.
+  keywords: [icons, sf symbols, svg, png, app icons, brand icons, self service icons]
+  platforms: [macOS]
+  cost: open-source
+  added: 2026-12-31
+  submitted_by: '@JordyThery'
+
 - name: iMazing Profile Editor
   url: https://imazing.com/profile-editor
   subcategory: Profiles & compliance
